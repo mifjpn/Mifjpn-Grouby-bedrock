@@ -1,0 +1,80 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.player.first_person.empty_hand": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "position": [
+            "13.2 + math.sin(q.life_time * 105.0) * 0.18",
+            "-9.4 + math.cos(q.life_time * 140.0) * 0.24 - (q.is_sneaking ? 1.1 : 0.0)",
+            "-11.6 + (q.is_sprinting ? -0.9 : 0.0)"
+          ],
+          "rotation": [
+            "96.0 + math.sin(q.life_time * 140.0) * 1.4 + (q.is_sneaking ? 7.0 : 0.0)",
+            "-38.0 + math.cos(q.life_time * 105.0) * 1.2",
+            "114.0"
+          ]
+        }
+      }
+    },
+    "animation.player.first_person.walk": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "position": [
+            "math.sin(-q.walk_distance * 180.0) * q.modified_move_speed * 1.15",
+            "-math.abs(math.cos(-q.walk_distance * 180.0)) * q.modified_move_speed * 1.35",
+            "0.0"
+          ]
+        },
+        "rightarm": {
+          "position": [
+            "math.sin(-q.walk_distance * 180.0) * q.modified_move_speed * 1.25",
+            "-math.abs(math.cos(-q.walk_distance * 180.0)) * q.modified_move_speed * 1.45",
+            "-math.abs(math.sin(-q.walk_distance * 180.0)) * q.modified_move_speed * 0.65"
+          ],
+          "rotation": [
+            "math.cos(-q.walk_distance * 180.0) * q.modified_move_speed * 4.5",
+            "0.0",
+            "math.sin(-q.walk_distance * 180.0) * q.modified_move_speed * 3.0"
+          ]
+        }
+      }
+    },
+    "animation.player.first_person.attack_rotation": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "position": [
+            "math.clamp(-14.5 * math.sin(math.sqrt(variable.attack_time) * 180.0), -16.0, 4.0)",
+            "math.sin(math.sqrt(variable.attack_time) * 360.0) * 4.8",
+            "-7.8 * math.sin(math.sqrt(variable.attack_time) * 180.0)"
+          ],
+          "rotation": [
+            "math.sin(math.sqrt(variable.attack_time) * 180.0) * -68.0",
+            "math.sin(math.sqrt(variable.attack_time) * 360.0) * 26.0",
+            "math.sin(variable.attack_time * 180.0) * -32.0"
+          ]
+        }
+      }
+    },
+    "animation.player.first_person.vr_attack_rotation": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "position": [
+            "5.0 * math.sin(variable.first_person_rotation_factor * variable.attack_time * 112.0)",
+            "(math.sin(variable.first_person_rotation_factor * (1.0 - variable.attack_time) * (1.0 - variable.attack_time) * 200.0) - 0.8) * 8.75 + 5.0",
+            "math.sin(variable.first_person_rotation_factor * variable.attack_time * 120.0) * 15.0"
+          ],
+          "rotation": [
+            "30.7 * math.sin(variable.first_person_rotation_factor * variable.attack_time * -180.0 - 45.0) * 1.5",
+            "0.0",
+            "21.8 * math.sin(variable.first_person_rotation_factor * variable.attack_time * 200.0 + 30.0) * 1.25"
+          ]
+        }
+      }
+    }
+  }
+}

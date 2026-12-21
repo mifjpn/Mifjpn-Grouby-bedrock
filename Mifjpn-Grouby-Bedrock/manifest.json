@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Grouby Punch & Hand Kinetics (Bedrock)",
+    "description": "Clean-Room First/Third-Person Pugilist Punch Swing, Footwork Bob & Crystalline Frost Vignette for Bedrock & Pocket 26.0+",
+    "uuid": "df7e2db4-c126-592c-89bf-2d6c301eb0d8",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "87bc8180-28cc-5826-8ab3-ba88b0c6696a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
