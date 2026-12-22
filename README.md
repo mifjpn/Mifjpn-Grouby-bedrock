@@ -8,8 +8,6 @@
 
 Procedural **Clean-Room First-Person & Third-Person Pugilist Punch Swing, Footwork Bob & 256x256 Crystalline Frost Vignette (`Mifjpn-Grouby-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock & Pocket Edition 26.0+** (`min_engine_version: 1.26.0`).
 
-外部アセットや第三者コードを一切使用せず、**1人称の素手ボクサー構え・移動フットワーク揺れ・手首のひねりが効いたコークスクリューパンチスイング、3人称＆ペーパードール連動の体幹回旋パンチモーション**、および 256x256 樹枝状氷結晶の粉雪凍結オーバーレイ（`powder_snow_outline.png`）を `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
